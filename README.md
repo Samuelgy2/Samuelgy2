@@ -1,13 +1,13 @@
-# Hola, soy Samuel Gutiérrez 👋
+# Hola, soy Samuel Gutiérrez
 
 Desarrollador de software full-stack en Medellín, Colombia. Hago sistemas para clientes reales:
 gestión contable, comercio electrónico y automatización de procesos.
 
 *Full-stack developer from Medellín, Colombia, building production systems for real clients. Open to remote work (English B2).*
 
-- 🎓 Tecnólogo en Análisis y Desarrollo de Software (ADSO), SENA
-- 🧭 Product Owner y desarrollador de **Ruta Contable**, el sistema administrativo de un club de BMX
-- 🌎 Abierto a proyectos remotos
+- Tecnólogo en Análisis y Desarrollo de Software (ADSO), SENA
+- Product Owner y desarrollador de **Ruta Contable**, el sistema administrativo de un club de BMX
+- Abierto a proyectos remotos
 
 ## Stack
 
